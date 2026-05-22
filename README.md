@@ -26,7 +26,7 @@ The first 4 bits of the input switches act as the Opcode:
 1. `control_unit.v`: The instruction decoder. It slices the 16-bit input into the opcode, register addresses (ra, rb, rd), memory addresses, and raw data ($\omega$).
 2. `alu.v`: The core execution unit. It houses the RAM and Register arrays, performs the requested math/logic operation on the rising edge of the clock, and updates the flags.
 3. `testbench.v`: The Top-Level module. It wires the control unit and ALU together, processes the ALU output (Sign check & BCD conversion), drives the 7-segment multiplexing (100MHz sys_clk), and manages the debounced button signal.
-4. `deneme.xdc`: Basys 3 master constraint file mapping inputs/outputs to physical pins.
+4. `constructor.xdc`: Basys 3 master constraint file mapping inputs/outputs to physical pins.
 
 ---
 
@@ -58,4 +58,4 @@ Giriş anahtarlarının en anlamlı 4 biti Opcode (İşlem Kodu) olarak çalış
 1. `control_unit.v`: Komut çözücü. 16-bitlik girişi parçalayarak opcode, yazmaç adresleri (ra, rb, rd), bellek adresi ve ham veri ($\omega$) sinyallerini ayırır.
 2. `alu.v`: Çekirdek işlem birimi. RAM ve Yazmaç dizilerini barındırır, saat sinyalinin yükselen kenarında istenen matematiksel/mantıksal işlemi yapar ve bayrakları günceller.
 3. `testbench.v`: Tepe (Top) modül. Kontrol birimi ve ALU'yu birbirine bağlar. ALU çıkışını işler (İşaret kontrolü ve BCD dönüşümü), 100MHz sistem saati ile 7-segment ekran taramasını (multiplexing) yönetir ve buton debouncer işlemini gerçekleştirir.
-4. `deneme.xdc`: Basys 3 üzerindeki fiziksel pin atamalarını (anahtar, buton, ekran, led) içeren kısıt (constraint) dosyası.
+4. `constructor.xdc`: Basys 3 üzerindeki fiziksel pin atamalarını (anahtar, buton, ekran, led) içeren kısıt (constraint) dosyası.
