@@ -1,6 +1,6 @@
 # 8-Bit ALU Design on Basys 3 FPGA
 
-## Project Overview
+## Project Overview 
 This repository contains the Verilog implementation of an 8-bit Arithmetic Logic Unit (ALU) designed for the Basys 3 FPGA. Developed as a term project for the ING220 Digital Electronics course, this system features internal RAM, a register file, and a custom instruction set. 
 
 Unlike basic ALU designs, this project includes advanced hardware handling such as button debouncing, signed number processing (2's complement), and dynamic Binary-to-BCD conversion for user-friendly decimal outputs on the 7-segment displays.
